@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tessera"
+version = "0.4.0"
+description = "Tessera artifact registry"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "Flask>=2.3,<3.1",
+    "Flask-SQLAlchemy>=3.0,<3.2",
+    "SQLAlchemy>=2.0,<2.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["tessera*"]
+exclude = ["tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
